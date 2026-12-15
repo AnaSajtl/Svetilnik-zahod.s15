@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="sl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kontakt - Svetilnik zahod</title>
+    <meta name="description" content="Svetilnik zahod je neprofitno društvo iz Maribora, ki mladim in družinam nudi brezplačno učno pomoč, mentorstvo in prostovoljske programe.">
+    <meta property="og:title" content="Kontakt – Svetilnik zahod">
+    <meta property="og:description" content="Svetilnik zahod je neprofitno društvo iz Maribora, ki mladim in družinam nudi brezplačno učno pomoč, mentorstvo in prostovoljske programe.">
+    <meta property="og:type" content="website">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,300;9..144,500&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">    <link rel="stylesheet" href="slog.css">
+</head>
+<body>
+<header class="glava">
+    <div class="ovoj glava-vrstica">
+        <a class="logotip" href="index.html" aria-label="Svetilnik zahod – domov">
+            <svg viewBox="0 0 32 32" width="30" height="30" aria-hidden="true"><circle cx="16" cy="16" r="15" fill="none" stroke="currentColor" stroke-width="2"/><path d="M16 6 L21 26 H11 Z" fill="currentColor"/><path d="M4 12 L12 14 M28 12 L20 14" stroke="#ff7a2f" stroke-width="2" stroke-linecap="round"/></svg>
+            <span>Svetilnik <em>zahod</em></span>
+        </a>
+        <nav class="meni" aria-label="Glavni meni">
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="preference.html">Preference</a></li>
+                <li><a href="kontakt.html" class="trenutna" aria-current="page">Kontakt</a></li>
+            </ul>
+        </nav>
+        <a class="gumb gumb-oranzen gumb-mali" href="kontakt.html">Pišite nam</a>
+    </div>
+</header>
+<main>
+    <section class="junak junak-mali">
+        <svg class="krivulje" viewBox="0 0 1200 600" preserveAspectRatio="none" aria-hidden="true">
+            <path d="M-50 480 C 250 380, 420 560, 700 420 S 1100 260, 1260 330"/>
+            <path d="M-50 520 C 280 420, 260 600, 740 460 S 1120 300, 1260 380"/>
+            <path d="M-50 560 C 310 460, 500 640, 780 500 S 1140 340, 1260 430" />
+        </svg>
+        <div class="ovoj">
+            <p class="nadnaslov">Kontakt</p>
+            <h1>Pišite nam. <em>Odgovorimo v dveh dneh.</em></h1>
+        </div>
+    </section>
+    <section class="odsek">
+        <div class="ovoj dva-stolpca">
+            <form class="obrazec" action="mailto:info@svetilnik-zahod.si" method="post" enctype="text/plain">
+                <div class="polje">
+                    <label for="ime">Ime</label>
+                    <input type="text" id="ime" name="ime" required autocomplete="name">
+                </div>
+                <div class="polje">
+                    <label for="eposta">E-pošta</label>
+                    <input type="email" id="eposta" name="eposta" required autocomplete="email">
+                </div>
+                <div class="polje">
+                    <label for="sporocilo">Sporočilo</label>
+                    <textarea id="sporocilo" name="sporocilo" rows="6"></textarea>
+                </div>
+                <button type="submit" class="gumb gumb-oranzen">Pošlji sporočilo</button>
+            </form>
+            <aside class="porocilo porocilo-stat">
+                <div class="porocilo-glava"><p>Kje smo</p><span>Maribor</span></div>
+                <dl>
+                    <div><dt>E-pošta</dt><dd>info@svetilnik-zahod.si</dd></div>
+                    <div><dt>Kraj</dt><dd>Maribor</dd></div>
+                    <div><dt>Ure</dt><dd>pon-pet, 14-19</dd></div>
+                </dl>
+            </aside>
+        </div>
+    </section>
+</main>
+<footer class="noga">
+    <div class="ovoj noga-mreza">
+        <div>
+            <p class="noga-logo">Svetilnik <em>zahod</em></p>
+            <p>Društvo za učno pomoč in mentorstvo<br>Maribor, Slovenija</p>
+        </div>
+        <div>
+            <h2>Strani</h2>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="preference.html">Preference</a></li>
+                <li><a href="kontakt.html">Kontakt</a></li>
+            </ul>
+        </div>
+        <div>
+            <h2>Kontakt</h2>
+            <ul>
+                <li>info@svetilnik-zahod.si</li>
+                <li>Maribor, Slovenija</li>
+                <li>pon-pet, 14.00-19.00</li>
+            </ul>
+        </div>
+    </div>
+    <div class="ovoj noga-spodaj">
+        <p>© 2026 Svetilnik zahod</p>
+        <p>Avtorica strani: <strong>Manca Bizjak</strong></p>
+    </div>
+</footer>
+</body>
+</html>
